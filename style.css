@@ -1,0 +1,83 @@
+@import url("https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #2b2f36, #5a4636);
+  color: white;
+}
+
+#addElement {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+h1 {
+  font-family: "Caveat Brush", cursive;
+  font-size: 4rem;
+  margin: 0 0 20px;
+}
+
+input {
+  width: 250px;
+  padding: 10px;
+  border: 1px solid #aaa;
+  border-radius: 3px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 11px 25px;
+  border: none;
+  border-radius: 3px;
+  background: #ff4208;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #d93500;
+}
+
+#message {
+  color: #ffb4a0;
+  min-height: 20px;
+}
+
+#listContainer {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px 40px;
+  background: rgba(255, 255, 255, 0.9);
+  color: #222;
+  border-radius: 5px;
+}
+
+#taskList li {
+  padding: 8px 0;
+  font-size: 1.2rem;
+  border-bottom: 1px dashed #ccc;
+  cursor: pointer;
+}
+
+#taskList li:hover {
+  text-decoration: line-through;
+  color: #ff4208;
+}
+
+/* Al imprimir */
+@media print {
+  body {
+    background: white;
+  }
+  #listContainer {
+    box-shadow: none;
+  }
+}
